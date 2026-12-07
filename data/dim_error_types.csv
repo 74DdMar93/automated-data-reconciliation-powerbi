@@ -1,0 +1,7 @@
+error_code,error_name,severity,owner_team,root_cause_category,description
+ERR-00,Matched / Clean,None,No Exception,Automated ETL,Record reconciled accurately within SLA
+ERR-01,Missing in Target,Critical,Data Engineering,API / Webhook Drop,Source transaction missing from reporting warehouse
+ERR-02,Duplicate Entry,Medium,Integration Team,Retry Loop,Multiple records ingested for single transaction ID
+ERR-03,Amount Mismatch,High,Finance & Billing,Transformation Logic,ZAR amount variance between PAS and warehouse
+ERR-04,Status Sync Failure,High,CRM / PAS Ops,State Sync Bug,Payment settled in PAS but stuck pending in warehouse
+ERR-05,SLA Latency Breach,Low,Data Operations,Queue Backlog,Ingestion delay exceeded 240-minute operational SLA

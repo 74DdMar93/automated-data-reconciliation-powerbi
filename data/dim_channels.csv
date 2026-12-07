@@ -1,0 +1,5 @@
+channel_id,channel_name,payment_category,integration_source
+CH-01,DebiCheck Mandate,Automated Debit,Core Banking API
+CH-02,Instant EFT,Online Payment,Payment Gateway Webhook
+CH-03,Card Recurring,Card Processor,Card Vault Batch
+CH-04,CRM Lead-to-Policy,Partner Onboarding,Lead Partner API
